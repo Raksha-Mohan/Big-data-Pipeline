@@ -1,0 +1,6 @@
+# Essential IoT Pipeline Dependencies
+kafka-python==2.0.2
+psycopg2-binary==2.9.7
+pandas==2.0.3
+prometheus-client==0.17.1
+requests==2.31.0
